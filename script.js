@@ -399,4 +399,12 @@ if (friends.includes("Levente")) {
     console.log("Levente nem a barátok között van.");
 }
 
-console.log("Meleg pornó");
+const janos = {
+  firstName: 'János',
+  lastName: 'Kovács',
+  age: 2037 - 1991,
+  job: 'tanár',
+  friends: ['Michael', 'Peter', 'Steven']
+};
+
+console.log(janos);
