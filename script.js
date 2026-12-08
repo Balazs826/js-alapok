@@ -445,23 +445,40 @@ const friends = ["Levente","Mate","Tanárúr"];
 
 // console.log(janos);
 
-const janos = {
-  firstName: 'János',
-  lastName: 'Kovács',
-  birthYear: 1991,
-  job: 'kábeldugdosó',
-  friends: ['Balázs', 'Csaszi', 'SAEH'],
-  hasDriversLicense: true,
+// const janos = {
+//   firstName: 'János',
+//   lastName: 'Kovács',
+//   birthYear: 1991,
+//   job: 'kábeldugdosó',
+//   friends: ['Balázs', 'Csaszi', 'SAEH'],
+//   hasDriversLicense: true,
 
-  calcAge: function () {
-    // console.log(this);
-    this.age = 2037 - this.birthYear;
-    return this.age;
-  }
-};
+//   calcAge: function () {
+//     // console.log(this);
+//     this.age = 2037 - this.birthYear;
+//     return this.age;
+//   }
+// };
 
-console.log(janos.calcAge(1991));
-// DRY
-console.log(janos['calcAge'](1991));
+// console.log(janos.calcAge(1991));
+// // DRY
+// console.log(janos['calcAge'](1991));
 
-console.log(janos.age);
+// console.log(janos.age);
+
+// for (let rep = 1; rep <= 10; rep++) {
+//   console.log('Súlyemelés -1. ismétlés🏋️‍♂️')
+// }
+
+// const janosArray = [
+//   'János',
+//   'Kovács',
+//   2037 - 1991,
+//   'tanár',
+//   ['Michael', 'Peter', 'Steven']
+// ];
+
+// for (let i = 0; i < janosArray.length; i++) {
+//   console.log(janosArray[i], );
+// }
+
