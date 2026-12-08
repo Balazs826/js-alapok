@@ -386,25 +386,82 @@ const friends = ["Levente","Mate","Tanárúr"];
 
 // console.log(shifted);
 
-console.log(friends.indexOf("Levente"));
-console.log(friends.indexOf("Oliver"));
+// console.log(friends.indexOf("Levente"));
+// console.log(friends.indexOf("Oliver"));
 
-console.log(friends.includes("Levente"));
-console.log(friends.includes("Oliver"));
+// console.log(friends.includes("Levente"));
+// console.log(friends.includes("Oliver"));
 
-if (friends.includes("Levente")) {
-    console.log("Levente a barátok között van.");
-    console.log(friends.indexOf("Levente"));
-} else {
-    console.log("Levente nem a barátok között van.");
-}
+// if (friends.includes("Levente")) {
+//     console.log("Levente a barátok között van.");
+//     console.log(friends.indexOf("Levente"));
+// } else {
+//     console.log("Levente nem a barátok között van.");
+// }
+
+// const janos = {
+//   firstName: 'János',
+//   lastName: 'Kovács',
+//   age: 2037 - 1991,
+//   job: 'tanár',
+//   friends: ['Michael', 'Peter', 'Steven']
+// };
+
+// console.log(janos);
+
+// const janos = {
+//   firstName: 'János',
+//   lastName: 'Kovács',
+//   age: 2027 - 1991,
+//   job: 'kábeldugdosó',
+//   friends : ['Csaszi','Balázs','Dávid','SAEH']
+// }
+
+// console.log(janos);
+
+// const nameKey = 'Name';
+
+// console.log(janos['last' + nameKey]);
+
+// console.log(janos['first' + nameKey]);
+
+// const interestedIn = prompt('Mit szeretnél tudni Jánosról? ');
+
+// console.log(interestedIn)
+// console.log(janos[interestedIn]);
+
+// console.log(janos[interestedIn] ? janos[interestedIn] : `Nincs ilyen adat Jánosról: ${interestedIn}`);
+// console.log(`${janos.firstName}nak ${janos.friends.length} barátja van, és a legjobb barátja ${janos.friends[0]}`);
+
+// if (janos[interestedIn]) {
+  
+//       console.log(janos[interestedIn]);
+//   } else {
+//       console.log(`Nincs ilyen adat Jánosról: ${interestedIn}`);
+  // }
+
+// janos.location = "Ecsegfalva";
+// janos['x'] = "@janos";
+
+// console.log(janos);
 
 const janos = {
   firstName: 'János',
   lastName: 'Kovács',
-  age: 2037 - 1991,
-  job: 'tanár',
-  friends: ['Michael', 'Peter', 'Steven']
+  birthYear: 1991,
+  job: 'kábeldugdosó',
+  friends: ['Balázs', 'Csaszi', 'SAEH'],
+  hasDriversLicense: true,
+
+  calcAge: function () {
+    // console.log(this);
+    this.age = 2037 - this.birthYear;
+    return this.age;
+  }
 };
 
-console.log(janos);
+console.log(janos.calcAge(1991));
+// DRY
+console.log(janos['calcAge'](1991));
+
+console.log(janos.age);
