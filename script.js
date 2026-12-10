@@ -470,15 +470,30 @@ const friends = ["Levente","Mate","Tanárúr"];
 //   console.log('Súlyemelés -1. ismétlés🏋️‍♂️')
 // }
 
-// const janosArray = [
-//   'János',
-//   'Kovács',
-//   2037 - 1991,
-//   'tanár',
-//   ['Michael', 'Peter', 'Steven']
-// ];
+const janosArray = [
+  'János',
+  'Kovács',
+  2037 - 1991,
+  'tanár',
+  ['Michael', 'Peter', 'Steven']
+];
 
 // for (let i = 0; i < janosArray.length; i++) {
 //   console.log(janosArray[i], );
 // }
 
+// const types = [];
+
+// for (let i = 0; i < janosArray.lengtzh; i++) {
+//   console.log(janosArray[i], typeof janosArray[i]);
+//   types[i] = typeof janosArray[i];
+// }
+
+console.log('--- ONLY STRINGS ---');
+
+for (let i = 0; i < janosArray.length; i++) {
+  if (typeof janosArray[i] !== 'string') continue;
+  else {
+    console.log(janosArray[i], typeof janosArray[i]);
+  }
+}
