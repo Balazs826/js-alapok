@@ -473,9 +473,9 @@ const friends = ["Levente","Mate","Tanárúr"];
 const janosArray = [
   'János',
   'Kovács',
-  2037 - 1991,
-  'tanár',
-  ['Michael', 'Peter', 'Steven']
+  2026 - 1991,
+  'kábeldugdosó',
+  ['Csaszi', 'Balazs', 'David','SAEH'],
 ];
 
 // for (let i = 0; i < janosArray.length; i++) {
@@ -489,11 +489,36 @@ const janosArray = [
 //   types[i] = typeof janosArray[i];
 // }
 
-console.log('--- ONLY STRINGS ---');
+// console.log('--- ONLY STRINGS ---');
 
-for (let i = 0; i < janosArray.length; i++) {
-  if (typeof janosArray[i] !== 'string') continue;
-  else {
-    console.log(janosArray[i], typeof janosArray[i]);
-  }
-}
+// for (let i = 0; i < janosArray.length; i++) {
+//   if (typeof janosArray[i] !== 'string') continue;
+//   else {
+//     console.log(janosArray[i], typeof janosArray[i]);
+//   }
+// }
+
+// console.log('--- Visszafelé ---');
+
+// for (let i = janosArray.length -1; i >= 0; i--) {
+//   console.log(janosArray[i],);
+// }
+
+
+// console.log('Balázs lemegy edzeni');
+
+// for (let ser = 1; ser <=4; ser++) {
+//   console.log(`Balázs gyakorlatának ${ser}. sorozata`);
+//   for (let rep = 1; rep <= 6; rep++) {
+//     console.log(`${rep}. ismétlés🏋️‍♂️`)
+//   }
+// }
+
+// let rep = 1;
+
+// while (rep <= 10) {
+//   console.log(rep);
+// }
+
+
+console.log(Math.random() )
